@@ -1,4 +1,4 @@
-Nickname: [AP10]4196Aptac000
+Nickname: [16AP]4196Aptac000
 Comida: 0
 Madera: 0
 Piedra: 0

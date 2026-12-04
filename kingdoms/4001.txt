@@ -1,4 +1,4 @@
-Nickname: [APA5]4001Aptac000
+Nickname: [05AP]4001Aptac000
 Comida: 0
 Madera: 0
 Piedra: 0
